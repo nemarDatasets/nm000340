@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study J)",
-  "description": "This dataset is Study J of bigP3BCI, a large open collection of P300-based brain-computer interface speller recordings. It contains 16-channel EEG from 20 healthy participants who used a 9x8 character grid with a performance-based row-column paradigm, with target and non-target flash events annotated with HED. The data are formatted for machine learning and benchmarking through MOABB.",
-  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier from 16 channels at 256 Hz, using a standard 10-20 montage and a 60 Hz line frequency. Participants completed one session each of a visual P300 speller task in a laboratory setting, with calibration followed by online-feedback testing. Events were labeled as Target or NonTarget, with epochs spanning 0-1.0 s after stimulus onset.",
+  "description": "This dataset contains P300-based brain-computer interface speller EEG recordings from 20 healthy participants in Study J of the bigP3BCI collection. Participants used a 9x8 character grid with a performance-based row-column stimulus paradigm. Data were recorded with a 16-channel g.USBamp system at 256 Hz and annotated with HED tags for target and non-target events. This version is a BIDS conversion generated with MOABB.",
+  "methods_description": "EEG was recorded from 16 channels with a g.tec g.USBamp at 256 Hz, using a standard 10-20 montage and 60 Hz line frequency. Participants performed a visual P300 speller task with online feedback in a laboratory setting. Events were labeled Target or NonTarget, with trials spanning 0 to 1.0 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,10 +28,7 @@
       "term": "P300"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "speller"
@@ -76,18 +73,20 @@
     "eeg"
   ],
   "sizes": [
-    "1.48 GB (1005 files)"
+    "2.03 GB (2009 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".jsonl",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "361fa9e1ff809991219b4423c280ab90b35fa4127d4e9d5db6494b47bddaec39"
+  "source_hash": "6db0a915d3fbf1e3ebb5d1ffd1d4875f76b7884ab8dd7398b24286bf7744b627"
 }
